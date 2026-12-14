@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/growthxpertco-gif/aura-matrix-scanner-app/releases/download/v1.1.2/AuraMatrix-1.1.2.apk",
+    "build":  17,
+    "version":  "1.1.2",
+    "notes":  "Every service card now has its own picture, matched to the service."
+}
