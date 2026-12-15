@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/growthxpertco-gif/aura-matrix-scanner-app/releases/download/v1.1.4/AuraMatrix-1.1.4.apk",
+    "build":  19,
+    "version":  "1.1.4",
+    "notes":  "Simpler page animation: pages now rise in and sink back down, no sideways swipe."
+}
