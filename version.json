@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/growthxpertco-gif/aura-matrix-scanner-app/releases/download/v1.1.5/AuraMatrix-1.1.5.apk",
+    "build":  20,
+    "version":  "1.1.5",
+    "notes":  "Safer: client data can no longer be copied by phone backup, secure connections only, protection added to the website and browser app."
+}
