@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/growthxpertco-gif/aura-matrix-scanner-app/releases/download/v1.1.7/AuraMatrix-1.1.7.apk",
+    "build":  22,
+    "version":  "1.1.7",
+    "notes":  "App no longer freezes when opening with many saved reports. Faster village search. Birth time shows midnight or noon clearly. Planetary period dates now use the birth place\u0027s time."
+}
