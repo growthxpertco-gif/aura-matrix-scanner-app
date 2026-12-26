@@ -1,0 +1,6 @@
+{
+    "apkUrl":  "https://github.com/growthxpertco-gif/aura-matrix-scanner-app/releases/download/v1.1.8/AuraMatrix-1.1.8.apk",
+    "build":  23,
+    "version":  "1.1.8",
+    "notes":  "7 Chakra report can now be filled from a photo\u0027s colours; the questions stay under Manual. Saved reports now open on screen in the browser app."
+}

@@ -1,0 +1,121 @@
+# Report pictures
+
+Public-domain (or CC0) files from Wikimedia Commons, resized.
+
+- `zodiac.jpg` - Alphonse Mucha - Zodiac, 1869.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Alphonse_Mucha_-_Zodiac,_1869.jpg
+- `stars.jpg` - 1660 celestial map of the constellations of the Southern Hemisphere.jpg - Public domain - https://commons.wikimedia.org/wiki/File:1660_celestial_map_of_the_constellations_of_the_Southern_Hemisphere.jpg
+- `planets.jpg` - Wright of Derby, The Orrery.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg
+- `nakshatra.jpg` - Chandra Vishnu.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Chandra_Vishnu.jpg
+- `mars.jpg` - Angraka graha.JPG - Public domain - https://commons.wikimedia.org/wiki/File:Angraka_graha.JPG
+- `serpent.jpg` - Kundalini serpent in yogin's belly.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Kundalini_serpent_in_yogin%27s_belly.jpg
+- `crown.jpg` - Painting of Maharaja Sher Singh in Durbar (court), enthroned with attendants and local ladies, attributed to Bishan Singh, circa 19th century.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Painting_of_Maharaja_Sher_Singh_in_Durbar_(court),_enthroned_with_attendants_and_local_ladies,_attributed_to_Bishan_Singh,_circa_19th_century.jpg
+- `astrolabe.jpg` - Astrolabe plan fig3.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Astrolabe_plan_fig3.jpg
+- `sundial.jpg` - Zodiac (PSF).png - Public domain - https://commons.wikimedia.org/wiki/File:Zodiac_(PSF).png
+- `manuscript.jpg` - Newar Language Manuscript from 16th century.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Newar_Language_Manuscript_from_16th_century.jpg
+- `redbook.jpg` - Manuscript painting of Abdullah Khan Alkozai surrounded by courtiers, Kashmir, 1798.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Manuscript_painting_of_Abdullah_Khan_Alkozai_surrounded_by_courtiers,_Kashmir,_1798.jpg
+- `pythagoras.jpg` - Pythagoras in the Roman Forum, Colosseum.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Pythagoras_in_the_Roman_Forum,_Colosseum.jpg
+- `magicsquare.jpg` - Albrecht Dürer - Melencolia I - Google Art Project (427760).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Melencolia_I_-_Google_Art_Project_(427760).jpg
+- `loshu.jpg` - Two Arithmetical Designs of Ancient China.png - Public domain - https://commons.wikimedia.org/wiki/File:Two_Arithmetical_Designs_of_Ancient_China.png
+- `mandala.jpg` - A folio from Vastu sastra hiti dayeka manuscript, mandala, Sanskrit language, Newari script - 2.jpg - CC0 - https://commons.wikimedia.org/wiki/File:A_folio_from_Vastu_sastra_hiti_dayeka_manuscript,_mandala,_Sanskrit_language,_Newari_script_-_2.jpg
+- `bagua.jpg` - Song Bronze Bagua Mirror with Eight Trigrams Decor.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Song_Bronze_Bagua_Mirror_with_Eight_Trigrams_Decor.jpg
+- `compass.jpg` - Compass rose detail from 1748 Bowen Mariner’s Compass and Armillary Sphere - Geographicus - CircleofWinds-bowen-1747 (cropped).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Compass_rose_detail_from_1748_Bowen_Mariner%E2%80%99s_Compass_and_Armillary_Sphere_-_Geographicus_-_CircleofWinds-bowen-1747_(cropped).jpg
+- `houseplan.jpg` - Décoration pour le museum de Milord Shelburne à Londres, D.8525.jpg - CC0 - https://commons.wikimedia.org/wiki/File:D%C3%A9coration_pour_le_museum_de_Milord_Shelburne_%C3%A0_Londres,_D.8525.jpg
+- `haveli.jpg` - "Temple and Car of Juganath, Puri," a lithograph by Fergusson and Dibdin, from 'Picturesque illustrations of ancient architecture of Hindostan', c.1850.jpg - Public domain - https://commons.wikimedia.org/wiki/File:%22Temple_and_Car_of_Juganath,_Puri,%22_a_lithograph_by_Fergusson_and_Dibdin,_from_%27Picturesque_illustrations_of_ancient_architecture_of_Hindostan%27,_c.1850.jpg
+- `temple.jpg` - Brihadisvara Temple, Thanjavur by Henry Salt.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Brihadisvara_Temple,_Thanjavur_by_Henry_Salt.jpg
+- `factory.jpg` - Apollokerzenfabrik innen.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Apollokerzenfabrik_innen.jpg
+- `farm.jpg` - An Indian village on the move, 1905 - NARA - 530815.jpg - Public domain - https://commons.wikimedia.org/wiki/File:An_Indian_village_on_the_move,_1905_-_NARA_-_530815.jpg
+- `botanical.jpg` - Capsicum annuum - Köhler–s Medizinal-Pflanzen-027.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Capsicum_annuum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-027.jpg
+- `globe.jpg` - (Venice) French goldsmith, mechanical celestial and terrestrial globe, post 1565 - Correr Museum.jpg - Public domain - https://commons.wikimedia.org/wiki/File:(Venice)_French_goldsmith,_mechanical_celestial_and_terrestrial_globe,_post_1565_-_Correr_Museum.jpg
+- `dowsing.jpg` - Divining Rod.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Divining_Rod.jpg
+- `pyramid.jpg` - Pyramids of Geezeh David Roberts.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Pyramids_of_Geezeh_David_Roberts.jpg
+- `door.jpg` - KITLV 88204 - Unknown - Entrance of a temple at Kichang in British India - 1897.tif - Public domain - https://commons.wikimedia.org/wiki/File:KITLV_88204_-_Unknown_-_Entrance_of_a_temple_at_Kichang_in_British_India_-_1897.tif
+- `water.jpg` - Dam on the Otonashi River at Oji Popularly Known as the 'Great Waterfall' (Oji Otonashigawa entia, sezoku Otaki to tonau) LACMA M.2007.152.9.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Dam_on_the_Otonashi_River_at_Oji_Popularly_Known_as_the_%27Great_Waterfall%27_(Oji_Otonashigawa_entia,_sezoku_Otaki_to_tonau)_LACMA_M.2007.152.9.jpg
+- `mining.jpg` - Bloomeried de re Metallica Agricola.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Bloomeried_de_re_Metallica_Agricola.jpg
+- `palm.jpg` - Chart of the Hand.png - Public domain - https://commons.wikimedia.org/wiki/File:Chart_of_the_Hand.png
+- `face.jpg` - LavaterHollowayFaces.png - Public domain - https://commons.wikimedia.org/wiki/File:LavaterHollowayFaces.png
+- `fingerprint.jpg` - Fingerprints taken by William James Herschel 1859-1860.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Fingerprints_taken_by_William_James_Herschel_1859-1860.jpg
+- `brain.jpg` - Vesalius 606c.png - Public domain - https://commons.wikimedia.org/wiki/File:Vesalius_606c.png
+- `watch.jpg` - Lip pocket watch.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Lip_pocket_watch.jpg
+- `hands.jpg` - Painting of Guru Nanak, from the left-door of a jyot cabinet, Sindh, circa early 20th century.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Nanak,_from_the_left-door_of_a_jyot_cabinet,_Sindh,_circa_early_20th_century.jpg
+- `crystal.jpg` - Plate IV- Quartz and Opal - DPLA - 8c000fd0258fff88cf23f36d42caefb4.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Plate_IV-_Quartz_and_Opal_-_DPLA_-_8c000fd0258fff88cf23f36d42caefb4.jpg
+- `gems.jpg` - Plate IV- Quartz and Opal - DPLA - 8c000fd0258fff88cf23f36d42caefb4.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Plate_IV-_Quartz_and_Opal_-_DPLA_-_8c000fd0258fff88cf23f36d42caefb4.jpg
+- `angel.jpg` - Gerard David - Virgin and Child with Four Angels - WGA6036.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Gerard_David_-_Virgin_and_Child_with_Four_Angels_-_WGA6036.jpg
+- `saint.jpg` - The Goddess Worshiped by Rishi Chyavana.jpeg - Public domain - https://commons.wikimedia.org/wiki/File:The_Goddess_Worshiped_by_Rishi_Chyavana.jpeg
+- `colour.jpg` - Goethe, Farbenkreis zur Symbolisierung des menschlichen Geistes- und Seelenlebens, 1809, square.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Goethe,_Farbenkreis_zur_Symbolisierung_des_menschlichen_Geistes-_und_Seelenlebens,_1809,_square.jpg
+- `chladni.jpg` - Bowing chladni plate.png - Public domain - https://commons.wikimedia.org/wiki/File:Bowing_chladni_plate.png
+- `magnet.jpg` - Chapter opening with illustration of man heating and hammering iron bar aligned in north-south orientation to magnetize it, decorated initial H and two cherubs, and surrounding text LCCN92518615.tif - Public domain - https://commons.wikimedia.org/wiki/File:Chapter_opening_with_illustration_of_man_heating_and_hammering_iron_bar_aligned_in_north-south_orientation_to_magnetize_it,_decorated_initial_H_and_two_cherubs,_and_surrounding_text_LCCN92518615.tif
+- `pendulum.jpg` - Harmonograph 9998.png - Public domain - https://commons.wikimedia.org/wiki/File:Harmonograph_9998.png
+- `flowers.jpg` - Köhler's Medizinal-Pflanzen in naturgetreuen Abbildungen mit kurz erläuterndem Texte (Plate 113) (8232785520).jpg - Public domain - https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_113)_(8232785520).jpg
+- `marma.jpg` - A Medical Thangka - Root of Health and Disease.jpg - Public domain - https://commons.wikimedia.org/wiki/File:A_Medical_Thangka_-_Root_of_Health_and_Disease.jpg
+- `chakra.jpg` - Yogin in meditation chakras kundalini snake.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Yogin_in_meditation_chakras_kundalini_snake.jpg
+- `kundalini.jpg` - Devi with Yogini Chakra Rajasthan C19th.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Devi_with_Yogini_Chakra_Rajasthan_C19th.jpg
+- `aura.jpg` - FIG. 9. VAGUE SELFISH AFFECTION.jpg - Public domain - https://commons.wikimedia.org/wiki/File:FIG._9._VAGUE_SELFISH_AFFECTION.jpg
+- `auraman.jpg` - LeadbeatherAstralSavageInvisibleMan.jpg - Public domain - https://commons.wikimedia.org/wiki/File:LeadbeatherAstralSavageInvisibleMan.jpg
+- `om.jpg` - Ganesha Basohli miniature circa 1730 Dubost p73.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg
+- `tantra.jpg` - Sarvavid Vairochana, From a Set of the Five Jina Buddhas, based on Complete Purification of All Evil Rebirths (Sarva Durgati Parishodana Tantra) LACMA AC1994.121.1.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Sarvavid_Vairochana,_From_a_Set_of_the_Five_Jina_Buddhas,_based_on_Complete_Purification_of_All_Evil_Rebirths_(Sarva_Durgati_Parishodana_Tantra)_LACMA_AC1994.121.1.jpg
+- `yantra.jpg` - Sri Yantra Correct Colors Johari 1974.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Sri_Yantra_Correct_Colors_Johari_1974.jpg
+- `durga.jpg` - Durga Mahishasura-mardini, the slayer of the buffalo demon.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Durga_Mahishasura-mardini,_the_slayer_of_the_buffalo_demon.jpg
+- `bagalamukhi.jpg` - Bagalamukhi.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Bagalamukhi.jpg
+- `havan.jpg` - Bilal Habshi - Yaja and Upayaja perform a sacrifice for the emergence of Dhrishtadyumna fr - 2013.305 - Cleveland Museum of Art.tif - CC0 - https://commons.wikimedia.org/wiki/File:Bilal_Habshi_-_Yaja_and_Upayaja_perform_a_sacrifice_for_the_emergence_of_Dhrishtadyumna_fr_-_2013.305_-_Cleveland_Museum_of_Art.tif
+- `lotus.jpg` - Waterhoen bij bloeiende lotus, RP-P-1999-415.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Waterhoen_bij_bloeiende_lotus,_RP-P-1999-415.jpg
+- `cosmos.jpg` - Flammarion Woodcut 1888 Color 2.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Flammarion_Woodcut_1888_Color_2.jpg
+- `tarot.jpg` - RWS Tarot 10 Wheel of Fortune.jpg - Public domain - https://commons.wikimedia.org/wiki/File:RWS_Tarot_10_Wheel_of_Fortune.jpg
+- `angelcard.jpg` - Temperance (Rider-Waite Smith tarot deck).png - Public domain - https://commons.wikimedia.org/wiki/File:Temperance_(Rider-Waite_Smith_tarot_deck).png
+- `oracle.jpg` - Cadmus Asks the Delphic Oracle Where He Can Find his Sister, Europa LACMA M.83.119.6.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Cadmus_Asks_the_Delphic_Oracle_Where_He_Can_Find_his_Sister,_Europa_LACMA_M.83.119.6.jpg
+- `runes.jpg` - Kensington-runestone flom-1910.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Kensington-runestone_flom-1910.jpg
+- `iching.jpg` - Fuxi order grid and circle (SBE vol 16, 1882).png - Public domain - https://commons.wikimedia.org/wiki/File:Fuxi_order_grid_and_circle_(SBE_vol_16,_1882).png
+- `teacup.jpg` - Pieter Gerritsz. van Roestraten (1629-1630-1700) - Still Life with Tea Cups - VIS.305 - Sheffield Galleries and Museums Trust.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Pieter_Gerritsz._van_Roestraten_(1629-1630-1700)_-_Still_Life_with_Tea_Cups_-_VIS.305_-_Sheffield_Galleries_and_Museums_Trust.jpg
+- `dream.jpg` - Odilon Redon - Symbolic Head - 1988.91 - Cleveland Museum of Art.tif - CC0 - https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Symbolic_Head_-_1988.91_-_Cleveland_Museum_of_Art.tif
+- `wheel.jpg` - Samsara.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Samsara.jpg
+- `birds.jpg` - Mansur-9.png - Public domain - https://commons.wikimedia.org/wiki/File:Mansur-9.png
+- `garuda.jpg` - Garuda Vishnu Laxmi.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Garuda_Vishnu_Laxmi.jpg
+- `ayurveda.jpg` - Sagar manthan (painting) circa 1820.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Sagar_manthan_(painting)_circa_1820.jpg
+- `rudraksha.jpg` - Elaeocarpus storckii00.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Elaeocarpus_storckii00.jpg
+- `meditation.jpg` - An old painting of an Indian Yogi, emphasizing the seven chakras with Sanskrit text.png - Public domain - https://commons.wikimedia.org/wiki/File:An_old_painting_of_an_Indian_Yogi,_emphasizing_the_seven_chakras_with_Sanskrit_text.png
+- `candle.jpg` - Georges de La Tour 022.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_022.jpg
+- `mandalaart.jpg` - Four Mandala Vajravali Thangka (cropped).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Four_Mandala_Vajravali_Thangka_(cropped).jpg
+- `geometry.jpg` - Mysterium Cosmographicum solar system model.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Mysterium_Cosmographicum_solar_system_model.jpg
+- `tesla.jpg` - Nikola Tesla, with his equipment EDIT.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Nikola_Tesla,_with_his_equipment_EDIT.jpg
+- `radhakrishna.jpg` - 3 Nichal Chand (attr) Krishna Celebrates Holi with Radha and the Gopis 1750-60 Boston MFA.jpg - Public domain - https://commons.wikimedia.org/wiki/File:3_Nichal_Chand_(attr)_Krishna_Celebrates_Holi_with_Radha_and_the_Gopis_1750-60_Boston_MFA.jpg
+- `sunrise.jpg` - Goddess Lakshmi by Raja Ravi Varma.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Goddess_Lakshmi_by_Raja_Ravi_Varma.jpg
+- `saraswati.jpg` - Raja Ravi Varma, Goddess Saraswati.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Saraswati.jpg
+- `kitchen.jpg` - A Kitchen Interior-IsaackKoedijck-BMA.jpg - Public domain - https://commons.wikimedia.org/wiki/File:A_Kitchen_Interior-IsaackKoedijck-BMA.jpg
+- `bedroom.jpg` - La Chambre à Arles, by Vincent van Gogh, from C2RMF.jpg - Public domain - https://commons.wikimedia.org/wiki/File:La_Chambre_%C3%A0_Arles,_by_Vincent_van_Gogh,_from_C2RMF.jpg
+- `library.jpg` - Jan van der Heyden - Library Interior with Still Life.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Jan_van_der_Heyden_-_Library_Interior_with_Still_Life.jpg
+- `starmap2.jpg` - 1660 celestial map of constellations according to Christian symbolism.jpg - Public domain - https://commons.wikimedia.org/wiki/File:1660_celestial_map_of_constellations_according_to_Christian_symbolism.jpg
+- `starmap3.jpg` - 1660 celestial map of the Southern Sky, illustrating the constellations of the Southern Hemisphere.jpg - Public domain - https://commons.wikimedia.org/wiki/File:1660_celestial_map_of_the_Southern_Sky,_illustrating_the_constellations_of_the_Southern_Hemisphere.jpg
+- `starmap4.jpg` - 1660 celestial map illustrating the constellations of the Northern Hemisphere superimposed over the earth's Southern Hemisphere.jpg - Public domain - https://commons.wikimedia.org/wiki/File:1660_celestial_map_illustrating_the_constellations_of_the_Northern_Hemisphere_superimposed_over_the_earth%27s_Southern_Hemisphere.jpg
+- `compass2.jpg` - Wind rose detail from 1775 Bonne Map or Chart of the Spheres and Compass Rose - Geographicus - Spheres-bonne-1775 (cropped).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Wind_rose_detail_from_1775_Bonne_Map_or_Chart_of_the_Spheres_and_Compass_Rose_-_Geographicus_-_Spheres-bonne-1775_(cropped).jpg
+- `compass3.jpg` - 1748 Bowen Mariner’s Compass and Armillary Sphere - Geographicus - CircleofWinds-bowen-1747.jpg - Public domain - https://commons.wikimedia.org/wiki/File:1748_Bowen_Mariner%E2%80%99s_Compass_and_Armillary_Sphere_-_Geographicus_-_CircleofWinds-bowen-1747.jpg
+- `ganesha.jpg` - Ganesha miniature painting.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Ganesha_miniature_painting.jpg
+- `ganesha2.jpg` - Ganesha Nurpur miniature circa 1810 Dubost p64.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Ganesha_Nurpur_miniature_circa_1810_Dubost_p64.jpg
+- `durbar.jpg` - Full painting of a durbar (court) scene of Maharaja Ranjit Singh during the reign of the Sikh Empire underneath a canopy, circa 1850.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Full_painting_of_a_durbar_(court)_scene_of_Maharaja_Ranjit_Singh_during_the_reign_of_the_Sikh_Empire_underneath_a_canopy,_circa_1850.jpg
+- `durbar2.jpg` - Painting of Maharaja Ranjit Singh in Durbar with members of his court, by Imam Bakhsh Lahori, ca.1841.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Painting_of_Maharaja_Ranjit_Singh_in_Durbar_with_members_of_his_court,_by_Imam_Bakhsh_Lahori,_ca.1841.jpg
+- `durga2.jpg` - Maker unknown, India - The Great Goddess Durga Slaying the Buffalo Demon (Mahishasuramardini) - Google Art Project.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Maker_unknown,_India_-_The_Great_Goddess_Durga_Slaying_the_Buffalo_Demon_(Mahishasuramardini)_-_Google_Art_Project.jpg
+- `thangka.jpg` - A Thangka depicting a Vajra Nairatmya Mandala. Tibet, 18th-Century.jpg - Public domain - https://commons.wikimedia.org/wiki/File:A_Thangka_depicting_a_Vajra_Nairatmya_Mandala._Tibet,_18th-Century.jpg
+- `flowers2.jpg` - Aconitum napellus - Köhler–s Medizinal-Pflanzen-151.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Aconitum_napellus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-151.jpg
+- `lotus2.jpg` - Lotus met vogel, RP-P-1999-449.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Lotus_met_vogel,_RP-P-1999-449.jpg
+- `tantra2.jpg` - Sarvavid Vairochana, From a Set of the Five Jina Buddhas, based on Complete Purification of All Evil Rebirths (Sarva Durgati Parishodana Tantra) LACMA AC1994.121.1 (cropped).jpg - Public domain - https://commons.wikimedia.org/wiki/File:Sarvavid_Vairochana,_From_a_Set_of_the_Five_Jina_Buddhas,_based_on_Complete_Purification_of_All_Evil_Rebirths_(Sarva_Durgati_Parishodana_Tantra)_LACMA_AC1994.121.1_(cropped).jpg
+- `mining2.jpg` - De re metallica - dowsing (125711292).jpg - Public domain - https://commons.wikimedia.org/wiki/File:De_re_metallica_-_dowsing_(125711292).jpg
+- `water2.jpg` - Noto Province- Waterfall Bay (Noto, Taki no ura) - Vanderbilt Fine Arts Gallery - 1972.025.tif - Public domain - https://commons.wikimedia.org/wiki/File:Noto_Province-_Waterfall_Bay_(Noto,_Taki_no_ura)_-_Vanderbilt_Fine_Arts_Gallery_-_1972.025.tif
+- `cosmos2.jpg` - Flammarion.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Flammarion.jpg
+- `mandala2.jpg` - 8th century dikpalas, Shaiva Hindu temple, Alampur, Telangana.jpg - CC0 - https://commons.wikimedia.org/wiki/File:8th_century_dikpalas,_Shaiva_Hindu_temple,_Alampur,_Telangana.jpg
+- `face2.jpg` - Doublures of characters.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Doublures_of_characters.jpg
+- `brain2.jpg` - Vesalius 609c.png - Public domain - https://commons.wikimedia.org/wiki/File:Vesalius_609c.png
+- `magnet2.jpg` - Title page of De magnete, with serpent wound about wooden T staff clasped by two hands LCCN92516342.tif - Public domain - https://commons.wikimedia.org/wiki/File:Title_page_of_De_magnete,_with_serpent_wound_about_wooden_T_staff_clasped_by_two_hands_LCCN92516342.tif
+- `globe2.jpg` - Terrestrial Globe MET 240594.jpg - CC0 - https://commons.wikimedia.org/wiki/File:Terrestrial_Globe_MET_240594.jpg
+- `lakshmi.jpg` - Raja Ravi Varma, Goddess Lakshmi, 1896.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg
+- `saraswati2.jpg` - Saraswati by Raja Ravi Varma.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Saraswati_by_Raja_Ravi_Varma.jpg
+- `yantra2.jpg` - Sri Yantra copper.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Sri_Yantra_copper.jpg
+- `yantra3.jpg` - Tripura-sundari yantra color.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Tripura-sundari_yantra_color.jpg
+- `geometry2.jpg` - Konjukce Saturnu a Jupiteru Originál.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Konjukce_Saturnu_a_Jupiteru_Origin%C3%A1l.jpg
+- `geometry3.jpg` - Kepler Mysterium.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Kepler_Mysterium.jpg
+- `auraforms.jpg` - Sudden fright - Annie Besant Thought Form - Project Gutenberg eText 16269.PNG - Public domain - https://commons.wikimedia.org/wiki/File:Sudden_fright_-_Annie_Besant_Thought_Form_-_Project_Gutenberg_eText_16269.PNG
+- `auraforms2.jpg` - Greed for alcohol - Annie Besant Thought Form - Project Gutenberg eText 16269.PNG - Public domain - https://commons.wikimedia.org/wiki/File:Greed_for_alcohol_-_Annie_Besant_Thought_Form_-_Project_Gutenberg_eText_16269.PNG
+- `dream2.jpg` - Odilon Redon - Flower Clouds - Google Art Project.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Flower_Clouds_-_Google_Art_Project.jpg
+- `dream3.jpg` - Redon, Odilon, Apparition, 1905-10.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Redon,_Odilon,_Apparition,_1905-10.jpg
+- `palm2.jpg` - Age as Computed on Lines of Life and Fate.png - Public domain - https://commons.wikimedia.org/wiki/File:Age_as_Computed_on_Lines_of_Life_and_Fate.png
+- `havan2.jpg` - India, Subimperial Mughal school, 17th century - The First Adventure of the White Horse, Page from the Khan Khanan's Razm Na - 1964.52 - Cleveland Museum of Art.tif - CC0 - https://commons.wikimedia.org/wiki/File:India,_Subimperial_Mughal_school,_17th_century_-_The_First_Adventure_of_the_White_Horse,_Page_from_the_Khan_Khanan%27s_Razm_Na_-_1964.52_-_Cleveland_Museum_of_Art.tif
+- `hands2.jpg` - Stanisław Samostrzelnik, Św Stanisław.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Samostrzelnik,_%C5%9Aw_Stanis%C5%82aw.jpg
+- `tesla2.jpg` - Tesla Colorado Springs lab-resonance between coils.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Tesla_Colorado_Springs_lab-resonance_between_coils.jpg
+- `library2.jpg` - Interior of a Library - Google Art Project.jpg - Public domain - https://commons.wikimedia.org/wiki/File:Interior_of_a_Library_-_Google_Art_Project.jpg
